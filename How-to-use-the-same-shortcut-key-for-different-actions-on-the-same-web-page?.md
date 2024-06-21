@@ -43,3 +43,16 @@ In this situation, we need to use the `accesskey-context` attribute, defining ea
 ```
 
 We will also need to add a custom handler with the `accesskey-handler` attribute for each of the fields (and make it also fire when the action button is clicked).
+
+---
+
+Check out the complete code in the file attached to the page.
+
+To see the example, run the following commands in the terminal, within the example directory:
+[how-to-same-hotkey.zip](https://github.com/user-attachments/files/15932025/how-to-same-hotkey.zip)
+
+
+```bash
+npm install
+npm run dev
+```
