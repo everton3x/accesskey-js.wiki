@@ -6,7 +6,7 @@
 
 ## How To's
 
-How to use the same shortcut key for different actions on the same web page?
+[How to use the same shortcut key for different actions on the same web page?](https://github.com/everton3x/accesskey-js/wiki/How-to-use-the-same-shortcut-key-for-different-actions-on-the-same-web-page%3F)
 
 ## Troubleshooting
 
